@@ -1,5 +1,22 @@
 Im folgenden Abschnitt wird Schritt für Schritt die korrekte Verkabelung dargestellt. Alle Verkabelungen kooperieren mit der aktuellen Software.
 
-#ESP 32
+### 1. ESP 32
 Der gewählte Microcontroller, mit dem zukünftig die Sensoren und Aktoren verbunden werden. Es ist zu beachten, dass sie den zuvor definierten Pins zugeordnet werden, damit der Source Code einwandfrei funktioniert. Eine Überarbeitung der Zuordnung der Pins ist nicht zu empfehlen, da zu jetzigem Zeitpunkt die benötigte Parameter bereits beachtet werden und ebenfalls der Bug der analogen Pins während der Verbindung mit dem WiFi berücksichtigt wird. Der zugehörige Link zu dem Bug:  https://github.com/espressif/arduino-esp32/issues/102
+
+### 2. Pumpe + Wasserschlauch
+Die Pumpe wird mit einem Wasserschlauch verbunden, um das Wasser aus dem Wasserbehälter an die Planze zu befördern. Da kein Schalter zur An- und Ausschaltung vorhanden ist, muss ein zusätzlicher Schalter integriert werden, um die Pumpe steuern zu können. Andernfalls ist die Pumpe dauerhaft in Betrieb.
+
+
+### 3.  Wifi-Steckdose + ESP32 Servo
+Die Wifi-Steckdose wird mit dem Stromstecker der Pumpe verbunden. Da die Wifi-Steckdose nicht mehr von IFTTT unterstützt wird, wird ein  Servo-Aktor verwendet, der den Button zur An- und Ausschaltung der Steckdose betätigt. Auf diese Weise kann indirekt die Wasserpumpe gesteuert werden. Die WiFi-Steckdose funktioniert ganz ohne Gateway (Hub).  
+
+### 4. Moisture sensor
+Pin 33. Der Moisture Sensor misst den Feuchtigkeitsgehalt der Pflanzenerde. Der Sensor funktioniert indem er Strom durch die Erde fließen lässt und daraufhin Werte erhält. Unterschiedlichen Pflanzenarten besitzen individuelle Höchst- und Mindestwerte der Erdfeuchtigkeit. Je höher der Wert, desto feuchter ist der Erde.
+
+
+### 5. Water sensor + Wasserbehälter
+Pin 34. Der Sensor dient zum Messen des Wasser-Levels innerhalb des Wasserbehälters. Er kann durch Messung der Leitfähigkeit anzeigen, ob der Sensor trocken, feucht oder vollständig in Wasser getaucht ist. Je höher der Wert, desto weniger Wasser befindet sich im Wasserbehälter. Ist der Wasserbehälter leer, erhält der Benutzer eine Benachrichtigung. Das Wasser muss eigenständig nachgefüllt werden.
+
+### 6. EPS32 Light bulb
+Pin 26. Die EPS32 Light bulb ist mit dem Wasserbehälter verbunden. Ist der Wasserbehälter leer, blinkt sie, um die Aufmerksamkeit des Benutzers zu wecken. 
 
