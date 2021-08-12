@@ -6,8 +6,7 @@ Im folgenden Abschnitt wird Schritt für Schritt die korrekte Verkabelung darges
 Der gewählte Microcontroller, mit dem zukünftig die Sensoren und Aktoren verbunden werden. Es ist zu beachten, dass sie den zuvor definierten Pins zugeordnet werden, damit der Source Code einwandfrei funktioniert. Eine Überarbeitung der Zuordnung der Pins ist nicht zu empfehlen, da zu jetzigem Zeitpunkt die benötigte Parameter bereits beachtet werden und ebenfalls der Bug der analogen Pins während der Verbindung mit dem WiFi berücksichtigt wird. Der zugehörige Link zu dem Bug:  https://github.com/espressif/arduino-esp32/issues/102
 
 ### 2. Pumpe + Wasserschlauch
-![](https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/2_Pumpe.PNG)
-![](https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/3_Wasserschlauch.PNG)
+<img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/2_Pumpe.PNG" height="150"> <img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/3_Wasserschlauch.PNG height="150">
 
 Die Pumpe wird mit einem Wasserschlauch verbunden, um das Wasser aus dem Wasserbehälter an die Planze zu befördern. Da kein Schalter zur An- und Ausschaltung vorhanden ist, muss ein zusätzlicher Schalter integriert werden, um die Pumpe steuern zu können. Andernfalls ist die Pumpe dauerhaft in Betrieb.
 
