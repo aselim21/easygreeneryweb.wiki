@@ -7,7 +7,7 @@ Der gewählte Microcontroller, mit dem zukünftig die Sensoren und Aktoren verbu
 
 ### 2. Pumpe + Wasserschlauch
 <img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/2_Pumpe.PNG" height="150"> 
-<img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/3_Wasserschlauch.PNG height="150">
+<img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/3_Wasserschlauch.PNG" height="150">
 
 Die Pumpe wird mit einem Wasserschlauch verbunden, um das Wasser aus dem Wasserbehälter an die Planze zu befördern. Da kein Schalter zur An- und Ausschaltung vorhanden ist, muss ein zusätzlicher Schalter integriert werden, um die Pumpe steuern zu können. Andernfalls ist die Pumpe dauerhaft in Betrieb.
 
