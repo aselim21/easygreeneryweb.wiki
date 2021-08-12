@@ -33,3 +33,23 @@ Pin 34. Der Sensor dient zum Messen des Wasser-Levels innerhalb des Wasserbehäl
 
 Pin 26. Die EPS32 Light bulb ist mit dem Wasserbehälter verbunden. Ist der Wasserbehälter leer, blinkt sie, um die Aufmerksamkeit des Benutzers zu wecken. 
 
+## Software:
+
+1. Webseite - Frontend
+* Nötig sind 3 Buttons, eine Tabelle, und ein Formular
+2. Server 
+* Node.js Server mit dem Framework Express einrichten.
+* Der Server soll mit DB und MQTT Broker kommunizieren können.
+* Benötigte Paketen:
+express; 
+mongodb; 
+mqtt; 
+3. MongoDB
+* Konto erstellen und eine kostenlose Datenbank einrichten würde reichen.
+4. ESP32 
+* Platform IO mit VS Code
+* Folgende Bibliotheken aus Platform IO installieren:
+ESP32Servo by Kevin Harrington; 
+PubSubClient; 
+5. MQTT Broker 
+* Es ist natürlich möglich einen privaten einzurichten, aber erstmal verwenden wir die offene von hivemq.com.
