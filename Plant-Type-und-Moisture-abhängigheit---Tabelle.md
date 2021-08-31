@@ -1,0 +1,1 @@
+![](https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/Plant-type-%26-Moisture-Tabelle.png)
