@@ -59,33 +59,33 @@ Preconditions: Moisture-Wert ist kleiner oder gleich 2750.
 
 ### TestCase für Anwendungsfall "Normal-Moisture für Tomato-Type"
 
-Preconditions: Plant type ist Tomato; Moisture-Wert ist zwischen 100 und 300.
+Preconditions: Plant type ist Tomato; Moisture-Wert ist zwischen 300 und 1000.
 	
 	1. Geh auf https://easy-greenery.herokuapp.com/ 
 	2. Navigiere zu "MyGarden" 
 	3. Klicke auf "Read sensors" Button.
 	4. Prüfe, dass in 4 Sekunden neuen Eintrag in die erste Zeile der Tabelle eingefügt wird.
-	5. Prüfe, dass der Moisture-Wert zwischen 100 und 300 ist.
+	5. Prüfe, dass der Moisture-Wert zwischen 300 und 1000 ist.
 	6. Prüfe, dass für den ersten Eintrag der Wert in der Spalte "Info" gleich "Normal" ist.
 
 ### TestCase für Anwendungsfall "Too-Dry-Moisture für Tomato-Type"
 
-Preconditions: Plant type ist Tomato; Moisture-Wert ist kleiner oder gleich 100.
+Preconditions: Plant type ist Tomato; Moisture-Wert ist kleiner oder gleich 300.
 	
 	1. Geh auf https://easy-greenery.herokuapp.com/ 
 	2. Navigiere zu "MyGarden" 
 	3. Klicke auf "Read sensors" Button.
 	4. Prüfe, dass in 4 Sekunden neuen Eintrag in die erste Zeile der Tabelle eingefügt wird.
-	5. Prüfe, dass der Moisture-Wert kleiner oder gleich 100 ist.
+	5. Prüfe, dass der Moisture-Wert kleiner oder gleich 300 ist.
 	6. Prüfe, dass für den ersten Eintrag der Wert in der Spalte "Info" gleich "TOO DRY!" ist.
 
 ### TestCase für Anwendungsfall "Too-Wet-Moisture für Tomato-Type"
 
-Preconditions: Plant type ist Tomato; Moisture-Wert ist größer oder gleich 100.
+Preconditions: Plant type ist Tomato; Moisture-Wert ist größer oder gleich 1000.
 	
 	1. Geh auf https://easy-greenery.herokuapp.com/ 
 	2. Navigiere zu "MyGarden" 
 	3. Klicke auf "Read sensors" Button.
 	4. Prüfe, dass in 4 Sekunden neuen Eintrag in die erste Zeile der Tabelle eingefügt wird.
-	5. Prüfe, dass der Moisture-Wert größer oder gleich 100 ist.
+	5. Prüfe, dass der Moisture-Wert größer oder gleich 1000 ist.
 	6. Prüfe, dass für den ersten Eintrag der Wert in der Spalte "Info" gleich "TOO WET!" ist.
