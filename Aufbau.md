@@ -52,7 +52,7 @@ mqtt;
 * Folgende Bibliotheken aus Platform IO installieren:
 ESP32Servo by Kevin Harrington; 
 PubSubClient; 
-### 5. MQTT Broker 
+#### 5. MQTT Broker 
 * Es ist natürlich möglich einen privaten einzurichten, aber erstmal verwenden wir die offene von hivemq.com.
 
 # Links
