@@ -32,7 +32,7 @@ Pin 34. Der Sensor dient zum Messen des Wasserlevels innerhalb des Wasserbehält
 ## 6. EPS32 Light bulb
 <img src="https://github.com/aselim21/easygreeneryweb/blob/main/fotos_fuer_bauanleitung/1.2_Light_bulb.PNG" height="150"> 
 
-Pin 26. Die EPS32 Light Bulb ist mit dem Wasserbehälter verbunden. Ist der Wasserbehälter leer, blinkt sie, um die Aufmerksamkeit des Benutzers zu wecken. 
+Pin 26. Die EPS32 Light bulb ist mit dem Wasserbehälter verbunden. Ist der Wasserbehälter leer, blinkt sie, um die Aufmerksamkeit des Benutzers zu wecken. 
 
 # Software
 
