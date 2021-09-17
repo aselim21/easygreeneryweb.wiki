@@ -53,7 +53,7 @@ mqtt;
 ESP32Servo by Kevin Harrington; 
 PubSubClient; 
 ## 5. MQTT Broker 
-* Verwendet wird ein privater von hivemq.com. Es besteht die Möglichkeit auch einen privaten Broker einzurichten.
+* Verwendet wird ein offener Broker von hivemq.com. Es besteht die Möglichkeit auch einen privaten Broker einzurichten.
 
 # Links
 
